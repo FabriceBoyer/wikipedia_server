@@ -1,6 +1,6 @@
 module github.com/fabriceboyer/wikipedia_server
 
-go 1.22
+go 1.25.0
 
 // replace github.com/fabriceboyer/common_go_utils => ../common_go_utils
 
@@ -12,7 +12,7 @@ require (
 	github.com/pkg/errors v0.9.1
 	github.com/pkg/profile v1.7.0
 	github.com/spf13/viper v1.19.0
-	golang.org/x/text v0.16.0
+	golang.org/x/text v0.39.0
 )
 
 require (
